@@ -1260,6 +1260,7 @@ main (int argc, char *argv[])
     bus_watch_id = gst_bus_add_watch (bus, bus_handler, NULL);
     gst_object_unref (bus);
 
+    PRINT (_("Test Print...\n"));
     PRINT (_("Setting pipeline to PAUSED ...\n"));
     ret = gst_element_set_state (pipeline, GST_STATE_PAUSED);
 
