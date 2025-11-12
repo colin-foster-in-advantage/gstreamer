@@ -483,8 +483,6 @@ gst_kms_memory_add_fb (GstMemory * mem, GstVideoInfo * vinfo, guint32 flags)
   alloc = GST_KMS_ALLOCATOR (mem->allocator);
   kmsmem = (GstKMSMemory *) mem;
 
-  gst_kms_memory_remove_fb (mem);
-
   w = GST_VIDEO_INFO_WIDTH (vinfo);
   h = GST_VIDEO_INFO_FIELD_HEIGHT (vinfo);
   fmt = gst_drm_format_from_video (GST_VIDEO_INFO_FORMAT (vinfo));
